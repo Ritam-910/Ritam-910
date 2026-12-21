@@ -66,33 +66,6 @@ Hi, I'm **Ritam** 🙌, a Computer Science (AI/ML) undergrad who loves **buildin
 ![](https://nirzak-streak-stats.vercel.app/?user=Ritam-910&theme=gruvbox&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ritam-910&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-</div>
-
-### 🏆 Trophies
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=Ritam-910&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10)
-
-</div>
-
-### 📈 Contribution Graph
-<div align="center">
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=Ritam-910&theme=react-dark&hide_border=true&area=true&custom_title=Ritam's%20Contribution%20Graph)
-
-</div>
-
-### 🧩 LeetCode Stats
-<div align="center">
-
-![](https://leetcard.jacob.workers.dev/tito_910?theme=dark&font=Karma&ext=heatmap)
-
-</div>
-
-
-<!-- ===================== FOOTER ===================== -->
-<div align="center">
-
 ### ✨ *Code. Learn. Build. Repeat.* ✨
 
 [![](https://visitcount.itsvg.in/api?id=Ritam-910&icon=0&color=0)](https://visitcount.itsvg.in)
