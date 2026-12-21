@@ -5,10 +5,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=F75C7E&center=true&vCenter=true&width=760&lines=%F0%9F%91%8B+Hi%2C+I'm+Ritam!;%F0%9F%A7%B1+I+love+Data+Structures+%26+Algorithms;%E2%9A%99%EF%B8%8F+I+build+clean+and+scalable+backend+APIs;%F0%9F%A4%96+I+ship+practical+Machine+Learning+solutions;%F0%9F%9A%80+Open+to+SDE+%26+ML+Internships)](https://git.io/typing-svg)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ritam-910&label=Profile%20Views&color=ff69b4&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/Ritam-910?style=for-the-badge&logo=github&color=8A2BE2)
-![Stars](https://img.shields.io/github/stars/Ritam-910?style=for-the-badge&logo=starship&color=FFB300)
-
 </div>
 
 
@@ -65,6 +61,11 @@ Hi, I'm **Ritam** 🙌, a Computer Science (AI/ML) undergrad who loves **buildin
 ![](https://github-readme-stats.vercel.app/api?username=Ritam-910&show_icons=true&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Ritam-910&theme=gruvbox&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ritam-910&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
 
 ### ✨ *Code. Learn. Build. Repeat.* ✨
 
